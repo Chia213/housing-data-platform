@@ -1,0 +1,9 @@
+venv
+.venv
+.env
+.*env*
+description*
+
+# Project documentation links
+miro.text
+videolink.txt
